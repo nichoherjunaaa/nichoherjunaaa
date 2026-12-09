@@ -1,33 +1,14 @@
-### `$ whoami`
-
-```bash
-nicho@github:~$ whoami
-
-> Peternak Ikan
-> Masih mencari tahu kenapa kode kemarin bisa jalan.
-```
-
-### `$ git log --oneline`
-
-**Riwayat commit yang mencerminkan perjalanan hidup:**
-
-```bash
-a1b2c3d feat: tambah fitur login
-d4e5f6g fix: perbaiki fitur login
-h7i8j9k fix: perbaiki perbaikan login
-l0m1n2o fix: ternyata masih error
-p3q4r5s revert: kembali ke masa lalu
-```
-
-*At least, Git masih percaya sama saya.*
-
-Terbuka untuk kolaborasi ataupun proyek yang requirement-nya berubah setelah selesai dikerjakan.
-
-```bash
-nicho@github:~$ echo "Thanks for visiting!"
-
-> Jangan lupa pull sebelum push.
-> Karena penyesalan selalu datang setelah git push --force.
-```
-
-**Have a nice day!** 🚀
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="42" alt="Java" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" alt="JavaScript" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="42" alt="Go" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42" alt="TypeScript" />
+</p>
+<p align="center">
+  <i>spesialis di laptop saya jalan kok :D</i>
+</p>
